@@ -945,6 +945,7 @@ Check the - [Resources containing multi-country links](#resources-containing-mul
 - [Company Registries by country](https://www.disputesregister.org/advice/company-registries-by-country)
 - [Catalogue of Research Databases](https://id.occrp.org/databases/)
 - [SAWEST Public Sources 2024](https://sawest.eu/)
+- [Baltic Firms](https://www.balticfirms.eu/en) - Company search for Lithuania, Latvia and Estonia from the official registers, in English
 
 ## Eswatini
 
@@ -1375,6 +1376,7 @@ Check the - [Resources containing multi-country links](#resources-containing-mul
 - [Company Registries by country](https://www.disputesregister.org/advice/company-registries-by-country)
 - [Catalogue of Research Databases](https://id.occrp.org/databases/)
 - [SAWEST Public Sources 2024](https://sawest.eu/)
+- [Baltic Firms](https://www.balticfirms.eu/en) - Company search for Lithuania, Latvia and Estonia from the official registers, in English
 
 ## Lebanon
 
@@ -1424,6 +1426,7 @@ Check the - [Resources containing multi-country links](#resources-containing-mul
 - [Company Registries by country](https://www.disputesregister.org/advice/company-registries-by-country)
 - [Catalogue of Research Databases](https://id.occrp.org/databases/)
 - [SAWEST Public Sources 2024](https://sawest.eu/)
+- [Baltic Firms](https://www.balticfirms.eu/en) - Company search for Lithuania, Latvia and Estonia from the official registers, in English
 
 ## Luxembourg
 
