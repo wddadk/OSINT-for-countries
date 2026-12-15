@@ -2567,6 +2567,7 @@ Check the - [Resources containing multi-country links](#resources-containing-mul
 - [World Media Map](https://start.me/p/lLaoXv/07-world)
 - [International White and Yellow Pages](https://www.wayp.com)
 - [Geotips Map](https://geotips.net) - World map with tips for Geo-OSINT
+- [The Organism](https://aianyone.wtf/) - Live 3D world map of armed conflict built only from named public records: GDELT news incidents each checked by an automated headline verifier, NASA FIRMS satellite heat, ADS-B military aircraft (adsb.lol) and GeoConfirmed geolocated footage. Free, no account; marks link out to their sources and no combat footage is hosted.
   
 ### Included in country sections above
 - [OSINT Map](https://cybdetective.com/osintmap/) - Worldwide map of OSINT tools
