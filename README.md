@@ -2567,6 +2567,7 @@ Check the - [Resources containing multi-country links](#resources-containing-mul
 - [World Media Map](https://start.me/p/lLaoXv/07-world)
 - [International White and Yellow Pages](https://www.wayp.com)
 - [Geotips Map](https://geotips.net) - World map with tips for Geo-OSINT
+- [Official Immigration Sources](https://github.com/runwhere-org/official-immigration-sources) - `32 countries` verified primary government immigration, visa, labour, civil-registration, and legislation portals with official domain allowlist and government news RSS OPML (CC-BY-4.0)
   
 ### Included in country sections above
 - [OSINT Map](https://cybdetective.com/osintmap/) - Worldwide map of OSINT tools
