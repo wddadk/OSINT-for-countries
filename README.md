@@ -1051,6 +1051,7 @@ Check the - [Resources containing multi-country links](#resources-containing-mul
 - [Company Registries by country](https://www.disputesregister.org/advice/company-registries-by-country)
 - [Catalogue of Research Databases](https://id.occrp.org/databases/)
 - [SAWEST Public Sources 2024](https://sawest.eu/)
+- [RufnummerFinder](https://www.rufnummerfinder.de/) - User reports on calls from German phone numbers, reviewed before publication, and a directory of more than 1,300 German area codes (Vorwahlen). Free, no account, in German.
 
 ## Ghana
 
