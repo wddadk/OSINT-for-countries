@@ -1903,6 +1903,7 @@ Check the - [Resources containing multi-country links](#resources-containing-mul
 - [OSINT Russie IEC-IES](https://start.me/p/0PeKwy/osint-russie-iec-ies)
 - [OSINT-Tools-Russia | Github](https://github.com/paulpogoda/OSINT-Tools-Russia)
 - [OSINT of Russia](https://unishka.substack.com/p/osint-of-russia)
+- [KontragentPro - Russian company records from official registers](https://kontragentpro.ru)
 - [OSINT International](https://start.me/p/7kDabv/osint-international)
 - [Worldwide OSINT tools map - Russia](https://cybdetective.com/osintmap/)
 - [intellitoolz](https://github.com/asharbinkhalil/intellitoolz?tab=readme-ov-file#country-specific-registers)
