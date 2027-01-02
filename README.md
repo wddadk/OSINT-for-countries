@@ -2567,6 +2567,7 @@ Check the - [Resources containing multi-country links](#resources-containing-mul
 - [World Media Map](https://start.me/p/lLaoXv/07-world)
 - [International White and Yellow Pages](https://www.wayp.com)
 - [Geotips Map](https://geotips.net) - World map with tips for Geo-OSINT
+- [Globe Intelligence](https://globeintelligence.net/live) - Live map of conflict events with a page per country and region, in 31 languages
   
 ### Included in country sections above
 - [OSINT Map](https://cybdetective.com/osintmap/) - Worldwide map of OSINT tools
